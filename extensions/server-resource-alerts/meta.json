@@ -1,0 +1,8 @@
+{
+  "name": "Server Resource Alerts",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Highlights CPU, memory, or disk readings above configurable thresholds.",
+  "description": "Watches elements marked with data-resource and displays an alert when their value exceeds the configured percentage."
+}

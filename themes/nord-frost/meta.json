@@ -1,0 +1,14 @@
+{
+  "name": "Nord Frost",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "A cool blue-gray Nord palette with frost accents.",
+  "description": "A Nord dark starter theme for PteroJS.",
+  "palette": {
+    "canvas": "#2e3440",
+    "sidebar": "#242933",
+    "surface": "#3b4252",
+    "accent": "#88c0d0"
+  }
+}

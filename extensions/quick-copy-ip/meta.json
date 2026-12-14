@@ -1,0 +1,8 @@
+{
+  "name": "Quick Copy IP",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Adds a one-click copy action for server addresses.",
+  "description": "Adds a copy button beside elements marked with data-server-address and shows a temporary copied status."
+}

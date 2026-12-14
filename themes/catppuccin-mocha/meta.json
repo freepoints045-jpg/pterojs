@@ -1,0 +1,14 @@
+{
+  "name": "Catppuccin Mocha",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "A soothing Mocha palette with mauve accents.",
+  "description": "A Catppuccin Mocha dark starter theme for PteroJS.",
+  "palette": {
+    "canvas": "#1e1e2e",
+    "sidebar": "#181825",
+    "surface": "#313244",
+    "accent": "#cba6f7"
+  }
+}

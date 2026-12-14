@@ -1,0 +1,43 @@
+:root {
+  color-scheme: dark;
+  --ptero-theme-canvas: #2e3440;
+  --ptero-theme-sidebar: #242933;
+  --ptero-theme-surface: #3b4252;
+  --ptero-theme-accent: #88c0d0;
+  --ptero-theme-text: #eceff4;
+  --ptero-theme-muted: #d8dee9;
+}
+
+body {
+  background: var(--ptero-theme-canvas) !important;
+  color: var(--ptero-theme-text);
+}
+
+.main-sidebar,
+.left-side,
+.sidebar,
+.main-header,
+.navbar,
+.content-wrapper,
+.right-side {
+  background-color: var(--ptero-theme-canvas);
+}
+
+.box,
+.panel,
+.modal-content,
+.dropdown-menu {
+  background-color: var(--ptero-theme-surface);
+  color: var(--ptero-theme-text);
+}
+
+a,
+.btn-primary,
+.label-primary {
+  color: var(--ptero-theme-accent);
+}
+
+.btn-primary,
+.label-primary {
+  border-color: var(--ptero-theme-accent);
+}

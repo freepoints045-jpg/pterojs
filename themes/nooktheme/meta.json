@@ -1,0 +1,14 @@
+{
+  "name": "NookTheme",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Dark charcoal surfaces with a bold red accent.",
+  "description": "A dark red and charcoal starter theme for PteroJS.",
+  "palette": {
+    "canvas": "#121212",
+    "sidebar": "#17171b",
+    "surface": "#212121",
+    "accent": "#c72510"
+  }
+}

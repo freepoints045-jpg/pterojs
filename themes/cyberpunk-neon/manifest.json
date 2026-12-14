@@ -1,0 +1,11 @@
+{
+  "id": "cyberpunk-neon",
+  "name": "Cyberpunk Neon",
+  "version": "1.0.0",
+  "type": "theme",
+  "mode": "frontend-bundle",
+  "entry": {
+    "assetsManifest": "assets/manifest.json",
+    "clientCss": "client.css"
+  }
+}

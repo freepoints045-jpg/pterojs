@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "repository": "freepoints045-jpg/pterojs",
+  "branch": "main",
+  "updatedAt": "2026-12-14T14:54:56.297Z",
+  "items": [
+    {
+      "id": "catppuccin-mocha",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Catppuccin Mocha",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A soothing Mocha palette with mauve accents.",
+      "description": "A Catppuccin Mocha dark starter theme for PteroJS.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#1e1e2e",
+        "sidebar": "#181825",
+        "surface": "#313244",
+        "accent": "#cba6f7"
+      },
+      "basePath": "themes/catppuccin-mocha",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "cyberpunk-neon",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Cyberpunk Neon",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A near-black cyberpunk palette with bright teal highlights.",
+      "description": "A neon cyber dark starter theme for PteroJS.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#0d0f1a",
+        "sidebar": "#090a12",
+        "surface": "#161a2e",
+        "accent": "#00f5d4"
+      },
+      "basePath": "themes/cyberpunk-neon",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "dracula-dark",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Dracula Dark",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A Dracula-inspired dark theme with violet accents.",
+      "description": "A Dracula dark starter theme for PteroJS.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#282a36",
+        "sidebar": "#21222c",
+        "surface": "#343746",
+        "accent": "#bd93f9"
+      },
+      "basePath": "themes/dracula-dark",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "emerald-matrix",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Emerald Matrix",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Slate surfaces and a vivid emerald-green accent.",
+      "description": "A slate and emerald dark starter theme for PteroJS.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#0f1715",
+        "sidebar": "#0a100e",
+        "surface": "#182622",
+        "accent": "#10b981"
+      },
+      "basePath": "themes/emerald-matrix",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "nooktheme",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "NookTheme",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Dark charcoal surfaces with a bold red accent.",
+      "description": "A dark red and charcoal starter theme for PteroJS.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#121212",
+        "sidebar": "#17171b",
+        "surface": "#212121",
+        "accent": "#c72510"
+      },
+      "basePath": "themes/nooktheme",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "nord-frost",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Nord Frost",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A cool blue-gray Nord palette with frost accents.",
+      "description": "A Nord dark starter theme for PteroJS.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#2e3440",
+        "sidebar": "#242933",
+        "surface": "#3b4252",
+        "accent": "#88c0d0"
+      },
+      "basePath": "themes/nord-frost",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "custom-footer-links",
+      "type": "extension",
+      "mode": "overlay",
+      "name": "Custom Footer Links",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Adds configurable Discord, status, and support links to the footer.",
+      "description": "Adds safe external links from window.PteroExtensionConfig.footerLinks to the page footer.",
+      "compatibleVersion": "1.15.x",
+      "basePath": "extensions/custom-footer-links",
+      "files": [
+        "client.css",
+        "client.js",
+        "manifest.json"
+      ],
+      "entry": {
+        "clientCss": "client.css",
+        "clientJs": "client.js"
+      }
+    },
+    {
+      "id": "maintenance-banner",
+      "type": "extension",
+      "mode": "overlay",
+      "name": "Maintenance Banner",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Shows an optional announcement or maintenance banner.",
+      "description": "Displays an accessible banner when configured through window.PteroExtensionConfig.maintenanceBanner.",
+      "compatibleVersion": "1.15.x",
+      "basePath": "extensions/maintenance-banner",
+      "files": [
+        "client.css",
+        "client.js",
+        "manifest.json"
+      ],
+      "entry": {
+        "clientCss": "client.css",
+        "clientJs": "client.js"
+      }
+    },
+    {
+      "id": "quick-copy-ip",
+      "type": "extension",
+      "mode": "overlay",
+      "name": "Quick Copy IP",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Adds a one-click copy action for server addresses.",
+      "description": "Adds a copy button beside elements marked with data-server-address and shows a temporary copied status.",
+      "compatibleVersion": "1.15.x",
+      "basePath": "extensions/quick-copy-ip",
+      "files": [
+        "client.css",
+        "client.js",
+        "manifest.json"
+      ],
+      "entry": {
+        "clientCss": "client.css",
+        "clientJs": "client.js"
+      }
+    },
+    {
+      "id": "server-resource-alerts",
+      "type": "extension",
+      "mode": "overlay",
+      "name": "Server Resource Alerts",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Highlights CPU, memory, or disk readings above configurable thresholds.",
+      "description": "Watches elements marked with data-resource and displays an alert when their value exceeds the configured percentage.",
+      "compatibleVersion": "1.15.x",
+      "basePath": "extensions/server-resource-alerts",
+      "files": [
+        "client.css",
+        "client.js",
+        "manifest.json"
+      ],
+      "entry": {
+        "clientCss": "client.css",
+        "clientJs": "client.js"
+      }
+    }
+  ]
+}

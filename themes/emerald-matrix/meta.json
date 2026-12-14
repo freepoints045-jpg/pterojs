@@ -1,0 +1,14 @@
+{
+  "name": "Emerald Matrix",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Slate surfaces and a vivid emerald-green accent.",
+  "description": "A slate and emerald dark starter theme for PteroJS.",
+  "palette": {
+    "canvas": "#0f1715",
+    "sidebar": "#0a100e",
+    "surface": "#182622",
+    "accent": "#10b981"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dracula-dark",
+  "name": "Dracula Dark",
+  "version": "1.0.0",
+  "type": "theme",
+  "mode": "frontend-bundle",
+  "entry": {
+    "assetsManifest": "assets/manifest.json",
+    "clientCss": "client.css"
+  }
+}

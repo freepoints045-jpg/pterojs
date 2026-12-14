@@ -1,0 +1,8 @@
+{
+  "name": "Maintenance Banner",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Shows an optional announcement or maintenance banner.",
+  "description": "Displays an accessible banner when configured through window.PteroExtensionConfig.maintenanceBanner."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Cyberpunk Neon",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "A near-black cyberpunk palette with bright teal highlights.",
+  "description": "A neon cyber dark starter theme for PteroJS.",
+  "palette": {
+    "canvas": "#0d0f1a",
+    "sidebar": "#090a12",
+    "surface": "#161a2e",
+    "accent": "#00f5d4"
+  }
+}
