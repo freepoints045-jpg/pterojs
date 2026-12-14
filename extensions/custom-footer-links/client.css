@@ -1,0 +1,6 @@
+.ptero-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-block: 0.75rem;
+}

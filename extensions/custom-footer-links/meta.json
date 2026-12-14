@@ -1,0 +1,8 @@
+{
+  "name": "Custom Footer Links",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Adds configurable Discord, status, and support links to the footer.",
+  "description": "Adds safe external links from window.PteroExtensionConfig.footerLinks to the page footer."
+}

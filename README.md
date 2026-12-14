@@ -102,6 +102,16 @@ npx tsx scripts/cli.ts db-restore <path-to-sql>              # Restore database 
 
 More docs: [Migration Guide](docs/MIGRATION.md) · [Testing Guide](docs/TESTING.md)
 
+## Themes & Extensions Registry
+
+The GitHub Browser registry is available as `freepoints045-jpg/pterojs` on the `main` branch. In PteroJS `/admin/browser`, use that repository and branch to browse the bundled themes and extensions. The catalog is generated from `themes/` and `extensions/`:
+
+```bash
+node scripts/build-catalog.js
+```
+
+Push changes to those folders or `scripts/` on `main` to automatically rebuild and commit `registry/catalog.json`.
+
 ---
 
 ## License & Credits

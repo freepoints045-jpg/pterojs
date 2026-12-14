@@ -1,0 +1,11 @@
+{
+  "id": "server-resource-alerts",
+  "name": "Server Resource Alerts",
+  "version": "1.0.0",
+  "type": "extension",
+  "mode": "overlay",
+  "entry": {
+    "clientJs": "client.js",
+    "clientCss": "client.css"
+  }
+}
