@@ -1,6 +1,7 @@
 {
   "name": "Twilight Horizon",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "Indigo-violet twilight glass with an embedded blocky horizon.",

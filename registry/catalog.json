@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "repository": "freepoints045-jpg/pterojs",
   "branch": "main",
-  "updatedAt": "2026-12-14T15:19:43.296Z",
+  "updatedAt": "2026-12-14T15:36:44.490Z",
   "items": [
     {
       "id": "catppuccin-mocha",
@@ -123,9 +123,9 @@
     {
       "id": "minecraft-meadow-zen",
       "type": "theme",
-      "mode": "frontend-bundle",
+      "mode": "overlay",
       "name": "Minecraft Meadow Zen",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "PteroJS Registry",
       "license": "MIT",
       "summary": "Emerald meadow glass with an embedded voxel valley landscape.",
@@ -152,9 +152,9 @@
     {
       "id": "minecraft-shader-glass",
       "type": "theme",
-      "mode": "frontend-bundle",
+      "mode": "overlay",
       "name": "Minecraft Shader Glass",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "PteroJS Registry",
       "license": "MIT",
       "summary": "Sky-blue shader glass with a self-contained voxel mountain landscape.",
@@ -239,9 +239,9 @@
     {
       "id": "twilight-horizon",
       "type": "theme",
-      "mode": "frontend-bundle",
+      "mode": "overlay",
       "name": "Twilight Horizon",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "PteroJS Registry",
       "license": "MIT",
       "summary": "Indigo-violet twilight glass with an embedded blocky horizon.",

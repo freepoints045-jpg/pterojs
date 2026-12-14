@@ -1,6 +1,7 @@
 {
   "name": "Minecraft Meadow Zen",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "Emerald meadow glass with an embedded voxel valley landscape.",

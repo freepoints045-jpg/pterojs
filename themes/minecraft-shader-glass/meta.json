@@ -1,6 +1,7 @@
 {
   "name": "Minecraft Shader Glass",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "Sky-blue shader glass with a self-contained voxel mountain landscape.",
