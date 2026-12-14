@@ -1,0 +1,14 @@
+{
+  "name": "Minecraft Shader Glass",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Sky-blue shader glass with a self-contained voxel mountain landscape.",
+  "description": "A Minecraft-inspired sky and shader theme with an embedded mountain backdrop, translucent slate surfaces, and frosted glass cards.",
+  "palette": {
+    "canvas": "#111827",
+    "sidebar": "#1e293b",
+    "surface": "#1e293b",
+    "accent": "#38bdf8"
+  }
+}

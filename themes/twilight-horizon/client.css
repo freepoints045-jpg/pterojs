@@ -1,0 +1,64 @@
+:root {
+  color-scheme: dark;
+  --ptero-theme-canvas: #1e1b4b;
+  --ptero-theme-sidebar: #312e81;
+  --ptero-theme-surface: #312e81;
+  --ptero-theme-accent: #818cf8;
+  --ptero-theme-text: #eef2ff;
+  --ptero-theme-muted: #c7c9f3;
+  --ptero-glass-panel: rgba(49, 46, 129, 0.64);
+}
+
+body {
+  color: var(--ptero-theme-text);
+  background-color: var(--ptero-theme-canvas) !important;
+  background-image:
+    linear-gradient(180deg, rgba(30, 27, 75, 0.3), rgba(24, 24, 64, 0.7)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cdefs%3E%3ClinearGradient id='sky' x2='0' y2='1'%3E%3Cstop stop-color='%23312e81'/%3E%3Cstop offset='.48' stop-color='%23818cf8'/%3E%3Cstop offset='.72' stop-color='%23f0abfc'/%3E%3Cstop offset='1' stop-color='%23fbcfe8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23sky)' d='M0 0h1600v900H0z'/%3E%3Ccircle cx='1180' cy='245' r='68' fill='%23f5d0fe' fill-opacity='.86'/%3E%3Cpath fill='%235b5ca8' d='M0 545 190 420l178 110 236-281 230 286 172-173 233 215 160-246 201 219v350H0z'/%3E%3Cpath fill='%233f3b83' d='m0 650 218-142 223 171 207-223 245 201 190-176 233 188 163-141 121 105v267H0z'/%3E%3Cpath fill='%232b285f' d='m0 726 259-117 210 97 247-157 226 163 236-122 210 110 212-114v314H0z'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 70% 22%, rgba(129, 140, 248, 0.24), transparent 36%);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.main-sidebar,
+.left-side,
+.sidebar,
+.main-header,
+.navbar {
+  background: rgba(30, 27, 75, 0.8);
+  color: var(--ptero-theme-text);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.content-wrapper,
+.right-side {
+  background: rgba(30, 27, 75, 0.2);
+}
+
+.box,
+.panel,
+.well,
+.modal-content,
+.dropdown-menu,
+.small-box {
+  color: var(--ptero-theme-text);
+  background: var(--ptero-glass-panel);
+  border: 1px solid rgba(199, 210, 254, 0.22);
+  border-radius: 14px;
+  box-shadow: 0 12px 36px rgba(19, 17, 57, 0.28);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+a,
+.btn-primary,
+.label-primary {
+  color: var(--ptero-theme-accent);
+}
+
+.btn-primary,
+.label-primary {
+  border-color: rgba(129, 140, 248, 0.58);
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Minecraft Meadow Zen",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Emerald meadow glass with an embedded voxel valley landscape.",
+  "description": "A calm Minecraft meadow theme with a self-contained green valley background, translucent forest panels, and frosted glass cards.",
+  "palette": {
+    "canvas": "#132a24",
+    "sidebar": "#1f3b33",
+    "surface": "#1f3b33",
+    "accent": "#34d399"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Twilight Horizon",
+  "version": "1.0.0",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "Indigo-violet twilight glass with an embedded blocky horizon.",
+  "description": "A Minecraft-inspired twilight theme with a self-contained violet horizon, translucent indigo surfaces, and frosted glass cards.",
+  "palette": {
+    "canvas": "#1e1b4b",
+    "sidebar": "#312e81",
+    "surface": "#312e81",
+    "accent": "#818cf8"
+  }
+}

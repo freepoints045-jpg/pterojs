@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "repository": "freepoints045-jpg/pterojs",
   "branch": "main",
-  "updatedAt": "2026-12-14T15:04:14.306Z",
+  "updatedAt": "2026-12-14T15:19:43.296Z",
   "items": [
     {
       "id": "catppuccin-mocha",
@@ -121,6 +121,64 @@
       }
     },
     {
+      "id": "minecraft-meadow-zen",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Minecraft Meadow Zen",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Emerald meadow glass with an embedded voxel valley landscape.",
+      "description": "A calm Minecraft meadow theme with a self-contained green valley background, translucent forest panels, and frosted glass cards.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#132a24",
+        "sidebar": "#1f3b33",
+        "surface": "#1f3b33",
+        "accent": "#34d399"
+      },
+      "basePath": "themes/minecraft-meadow-zen",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "minecraft-shader-glass",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Minecraft Shader Glass",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Sky-blue shader glass with a self-contained voxel mountain landscape.",
+      "description": "A Minecraft-inspired sky and shader theme with an embedded mountain backdrop, translucent slate surfaces, and frosted glass cards.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#111827",
+        "sidebar": "#1e293b",
+        "surface": "#1e293b",
+        "accent": "#38bdf8"
+      },
+      "basePath": "themes/minecraft-shader-glass",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
       "id": "nooktheme",
       "type": "theme",
       "mode": "frontend-bundle",
@@ -167,6 +225,35 @@
         "accent": "#88c0d0"
       },
       "basePath": "themes/nord-frost",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "twilight-horizon",
+      "type": "theme",
+      "mode": "frontend-bundle",
+      "name": "Twilight Horizon",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "Indigo-violet twilight glass with an embedded blocky horizon.",
+      "description": "A Minecraft-inspired twilight theme with a self-contained violet horizon, translucent indigo surfaces, and frosted glass cards.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#1e1b4b",
+        "sidebar": "#312e81",
+        "surface": "#312e81",
+        "accent": "#818cf8"
+      },
+      "basePath": "themes/twilight-horizon",
       "files": [
         "assets/bundle.js",
         "assets/manifest.json",

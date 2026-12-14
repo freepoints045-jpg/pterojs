@@ -1,0 +1,11 @@
+{
+  "id": "minecraft-meadow-zen",
+  "name": "Minecraft Meadow Zen",
+  "version": "1.0.0",
+  "type": "theme",
+  "mode": "frontend-bundle",
+  "entry": {
+    "assetsManifest": "assets/manifest.json",
+    "clientCss": "client.css"
+  }
+}
