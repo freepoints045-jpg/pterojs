@@ -1,6 +1,7 @@
 {
   "name": "Catppuccin Mocha",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "A soothing Mocha palette with mauve accents.",

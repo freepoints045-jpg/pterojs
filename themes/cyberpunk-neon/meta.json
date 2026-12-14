@@ -1,6 +1,7 @@
 {
   "name": "Cyberpunk Neon",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "A near-black cyberpunk palette with bright teal highlights.",

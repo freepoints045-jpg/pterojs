@@ -1,6 +1,7 @@
 {
   "name": "Emerald Matrix",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "Slate surfaces and a vivid emerald-green accent.",

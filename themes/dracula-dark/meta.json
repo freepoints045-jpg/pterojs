@@ -1,6 +1,7 @@
 {
   "name": "Dracula Dark",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
   "summary": "A Dracula-inspired dark theme with violet accents.",
