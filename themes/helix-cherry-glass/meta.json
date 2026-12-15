@@ -1,0 +1,15 @@
+{
+  "name": "Helix Cherry Glass",
+  "version": "1.0.0",
+  "mode": "overlay",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "A cherry-blossom Minecraft landscape with sky-blue glass surfaces.",
+  "description": "A full-bleed, self-contained voxel cherry-blossom landscape with a dark readability veil, translucent slate panels, accessible form controls, and sky-blue accents.",
+  "palette": {
+    "canvas": "#172033",
+    "sidebar": "#1e293b",
+    "surface": "#334155",
+    "accent": "#38bdf8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "helix-cherry-glass",
+  "name": "Helix Cherry Glass",
+  "version": "1.0.0",
+  "type": "theme",
+  "mode": "overlay",
+  "entry": {
+    "assetsManifest": "assets/manifest.json",
+    "clientCss": "client.css"
+  }
+}

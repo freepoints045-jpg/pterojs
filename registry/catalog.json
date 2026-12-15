@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "repository": "freepoints045-jpg/pterojs",
   "branch": "main",
-  "updatedAt": "2026-12-14T15:51:03.399Z",
+  "updatedAt": "2026-12-15T05:56:24.476Z",
   "items": [
     {
       "id": "catppuccin-mocha",
@@ -109,6 +109,35 @@
         "accent": "#10b981"
       },
       "basePath": "themes/emerald-matrix",
+      "files": [
+        "assets/bundle.js",
+        "assets/manifest.json",
+        "client.css",
+        "manifest.json"
+      ],
+      "entry": {
+        "assetsManifest": "assets/manifest.json",
+        "clientCss": "client.css"
+      }
+    },
+    {
+      "id": "helix-cherry-glass",
+      "type": "theme",
+      "mode": "overlay",
+      "name": "Helix Cherry Glass",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A cherry-blossom Minecraft landscape with sky-blue glass surfaces.",
+      "description": "A full-bleed, self-contained voxel cherry-blossom landscape with a dark readability veil, translucent slate panels, accessible form controls, and sky-blue accents.",
+      "compatibleVersion": "1.15.x",
+      "palette": {
+        "canvas": "#172033",
+        "sidebar": "#1e293b",
+        "surface": "#334155",
+        "accent": "#38bdf8"
+      },
+      "basePath": "themes/helix-cherry-glass",
       "files": [
         "assets/bundle.js",
         "assets/manifest.json",
