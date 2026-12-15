@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "repository": "freepoints045-jpg/pterojs",
   "branch": "main",
-  "updatedAt": "2026-12-15T06:09:33.073Z",
+  "updatedAt": "2026-12-15T06:10:57.733Z",
   "items": [
     {
       "id": "catppuccin-mocha",
@@ -183,11 +183,11 @@
       "type": "theme",
       "mode": "overlay",
       "name": "Minecraft Shader Glass",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "PteroJS Registry",
       "license": "MIT",
-      "summary": "Sky-blue frosted glass over a scenic cherry-blossom sunset landscape.",
-      "description": "A Minecraft-inspired shader glass theme with a full-bleed scenic photo, gradient fallback, animated readability tint, translucent slate panels, and sky-blue accents.",
+      "summary": "NookTheme-inspired sky-blue glass over a scenic cherry-blossom sunset.",
+      "description": "Preserves PteroJS panel layout as a CSS overlay while adding a full-bleed scenic photo, gradient fallback, animated readability tint, translucent slate panels, and sky-blue accents.",
       "compatibleVersion": "1.15.x",
       "palette": {
         "canvas": "#111827",

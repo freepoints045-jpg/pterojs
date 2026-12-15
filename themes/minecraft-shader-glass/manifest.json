@@ -1,7 +1,7 @@
 {
   "id": "minecraft-shader-glass",
   "name": "Minecraft Shader Glass",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "theme",
   "mode": "overlay",
   "entry": {

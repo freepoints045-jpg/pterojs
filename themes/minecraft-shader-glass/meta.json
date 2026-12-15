@@ -1,11 +1,11 @@
 {
   "name": "Minecraft Shader Glass",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "mode": "overlay",
   "author": "PteroJS Registry",
   "license": "MIT",
-  "summary": "Sky-blue frosted glass over a scenic cherry-blossom sunset landscape.",
-  "description": "A Minecraft-inspired shader glass theme with a full-bleed scenic photo, gradient fallback, animated readability tint, translucent slate panels, and sky-blue accents.",
+  "summary": "NookTheme-inspired sky-blue glass over a scenic cherry-blossom sunset.",
+  "description": "Preserves PteroJS panel layout as a CSS overlay while adding a full-bleed scenic photo, gradient fallback, animated readability tint, translucent slate panels, and sky-blue accents.",
   "palette": {
     "canvas": "#111827",
     "sidebar": "#1e293b",
