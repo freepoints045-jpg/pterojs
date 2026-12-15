@@ -1,0 +1,12 @@
+{
+  "id": "plugin-installer",
+  "type": "extension",
+  "name": "Plugin Installer",
+  "version": "1.0.0",
+  "mode": "overlay",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "A searchable plugin install/update panel starter for Minecraft servers.",
+  "description": "Provides a curated Paper and Spigot plugin list with explicit install and update actions. A trusted server-side adapter must validate compatibility, fetch approved artifacts, and install them; without it, no files are changed.",
+  "compatibleVersion": "1.15.x"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "plugin-installer",
+  "name": "Plugin Installer",
+  "version": "1.0.0",
+  "type": "extension",
+  "mode": "overlay",
+  "entry": {
+    "clientJs": "client.js",
+    "clientCss": "client.css"
+  }
+}

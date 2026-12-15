@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "repository": "freepoints045-jpg/pterojs",
   "branch": "main",
-  "updatedAt": "2026-12-15T06:04:18.815Z",
+  "updatedAt": "2026-12-15T06:09:33.073Z",
   "items": [
     {
       "id": "catppuccin-mocha",
@@ -339,6 +339,29 @@
       }
     },
     {
+      "id": "plugin-installer",
+      "type": "extension",
+      "mode": "overlay",
+      "name": "Plugin Installer",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A searchable plugin install/update panel starter for Minecraft servers.",
+      "description": "Provides a curated Paper and Spigot plugin list with explicit install and update actions. A trusted server-side adapter must validate compatibility, fetch approved artifacts, and install them; without it, no files are changed.",
+      "compatibleVersion": "1.15.x",
+      "basePath": "extensions/plugin-installer",
+      "files": [
+        "assets/manifest.json",
+        "client.css",
+        "client.js",
+        "manifest.json"
+      ],
+      "entry": {
+        "clientCss": "client.css",
+        "clientJs": "client.js"
+      }
+    },
+    {
       "id": "quick-copy-ip",
       "type": "extension",
       "mode": "overlay",
@@ -373,6 +396,29 @@
       "compatibleVersion": "1.15.x",
       "basePath": "extensions/server-resource-alerts",
       "files": [
+        "client.css",
+        "client.js",
+        "manifest.json"
+      ],
+      "entry": {
+        "clientCss": "client.css",
+        "clientJs": "client.js"
+      }
+    },
+    {
+      "id": "version-changer",
+      "type": "extension",
+      "mode": "overlay",
+      "name": "Version Changer",
+      "version": "1.0.0",
+      "author": "PteroJS Registry",
+      "license": "MIT",
+      "summary": "A per-server version selector starter for common Minecraft software.",
+      "description": "Adds a compact Paper, Purpur, Fabric, and Vanilla version panel on server pages. Actual changes require a trusted backend adapter; without one, the panel clearly reports that no change was made.",
+      "compatibleVersion": "1.15.x",
+      "basePath": "extensions/version-changer",
+      "files": [
+        "assets/manifest.json",
         "client.css",
         "client.js",
         "manifest.json"

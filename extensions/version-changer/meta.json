@@ -1,0 +1,12 @@
+{
+  "id": "version-changer",
+  "type": "extension",
+  "name": "Version Changer",
+  "version": "1.0.0",
+  "mode": "overlay",
+  "author": "PteroJS Registry",
+  "license": "MIT",
+  "summary": "A per-server version selector starter for common Minecraft software.",
+  "description": "Adds a compact Paper, Purpur, Fabric, and Vanilla version panel on server pages. Actual changes require a trusted backend adapter; without one, the panel clearly reports that no change was made.",
+  "compatibleVersion": "1.15.x"
+}
