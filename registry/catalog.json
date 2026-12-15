@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "repository": "freepoints045-jpg/pterojs",
   "branch": "main",
-  "updatedAt": "2026-12-15T05:56:24.476Z",
+  "updatedAt": "2026-12-15T06:04:18.815Z",
   "items": [
     {
       "id": "catppuccin-mocha",
@@ -183,11 +183,11 @@
       "type": "theme",
       "mode": "overlay",
       "name": "Minecraft Shader Glass",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "PteroJS Registry",
       "license": "MIT",
-      "summary": "Sky-blue shader glass with a self-contained voxel mountain landscape.",
-      "description": "A Minecraft-inspired sky and shader theme with an embedded mountain backdrop, translucent slate surfaces, and frosted glass cards.",
+      "summary": "Sky-blue frosted glass over a scenic cherry-blossom sunset landscape.",
+      "description": "A Minecraft-inspired shader glass theme with a full-bleed scenic photo, gradient fallback, animated readability tint, translucent slate panels, and sky-blue accents.",
       "compatibleVersion": "1.15.x",
       "palette": {
         "canvas": "#111827",
